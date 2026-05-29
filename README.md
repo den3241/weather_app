@@ -1,3 +1,4 @@
-# weather_app
+Приложение показывает текущую погоду по городу (по умолчанию в Челябинске) с помощью OpenWeatherMap API.
 
-A new Flutter project.
+Интерфейс приложения
+![app](screenshots/app.png)
